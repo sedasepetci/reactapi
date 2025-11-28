@@ -156,3 +156,4 @@ D:\e-commerce\API\obj\Debug\net9.0\refint\API.dll
 D:\e-commerce\API\obj\Debug\net9.0\API.pdb
 D:\e-commerce\API\obj\Debug\net9.0\API.genruntimeconfig.cache
 D:\e-commerce\API\obj\Debug\net9.0\ref\API.dll
+D:\e-commerce\API\obj\Debug\net9.0\API.sourcelink.json

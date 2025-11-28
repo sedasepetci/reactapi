@@ -5,7 +5,7 @@ export interface IProduct
     description?:string,
      price:number,
       isActive:boolean,
-      ImageUrl?:string,
+      imageUrl?:string,
     stock?:number
 
 }
